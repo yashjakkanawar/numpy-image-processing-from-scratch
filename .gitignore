@@ -1,0 +1,58 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Python packaging / build
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+
+# Local configuration / secrets
+.env
+.env.*
+!.env.example
+
+# Generated image outputs
+# images/output/
+
+# Optional: large/local input images
+# Uncomment if you do not want to commit input images to GitHub
+# images/input/
+
+# Backup files
+*.bak
+*.backup
+
+# Local notebooks exports / scratch files
+*.html
